@@ -1,0 +1,66 @@
+{
+  "above_source": {
+    "x": 313.46,
+    "y": -62.67,
+    "z": -100,
+    "r": -160
+  },
+  "source": {
+    "x": 313.46,
+    "y": -62.67,
+    "z": -130,
+    "r": -160
+  },
+  "above_finished": {
+    "x": 271,
+    "y": -21,
+    "z": -100,
+    "r": -160
+  },
+  "finished": {
+    "x": 271,
+    "y": -21,
+    "z": -130,
+    "r": -160
+  },
+  "measured_matrix_cells": {
+    "2-2": {
+      "x": 186,
+      "y": -147,
+      "z": -120,
+      "r": -160
+    },
+    "2-8": {
+      "x": 189,
+      "y": 106,
+      "z": -120,
+      "r": -160
+    },
+    "4-5": {
+      "x": 271,
+      "y": -21,
+      "z": -120,
+      "r": -160
+    },
+    "6-2": {
+      "x": 355,
+      "y": -147,
+      "z": -120,
+      "r": -160
+    },
+    "6-8": {
+      "x": 357,
+      "y": 106,
+      "z": -120,
+      "r": -160
+    }
+  },
+  "notes": {
+    "lab1_positions": "Labor 1 planeeritud nelja positsiooni koordinaadid kasutaja 05.12.2026 kirjeldusest; X/Y: source Matrix 5-4 arvutuslik, finished Matrix 4-5 käsitsi mõõdetud.",
+    "z": "Z=-130 mm haaramiseks ja asetamiseks ning Z=-100 mm kõrgendatud liikumiseks: kasutaja kinnitas 05.12.2026 ühe 10% täieliku proovitsükli ja eraldi 10 täielikku 20% ülekandekatset. See ei kinnita muude trajektooride ohutust.",
+    "r": "R=-160 kraadi on võetud eelneva Matrixi kalibreerimisel kasutatud orientatsiooni järgi, mitte selles tõstmisülesandes eraldi kinnitatud; kontrollida enne tööliikumist.",
+    "measured_matrix_cells": "Viis käsitsi mõõdetud Matrixi keskpunkti (Z=-120 mm juures) on eraldi all alles; Matrix 5-4 X/Y on arvutuslik, mitte käsitsi eraldi mõõdetud.",
+    "test_status": "05.12.2026: kasutaja kinnitas pärast vahekatseid eraldi 10/10 täisülekannet lähtekohast Matrix 5-4 sihtkohta Matrix 4-5 kiirusel 20%. docs/pick_test.csv sisaldab nende katsete vaatlustulemusi; eraldi automaatset masinalogi uue kümne täieliku tsükli kohta ei esitatud. Varasem 10% üksik täistsükkel ja 20% samas asukohas üles-alla katsete logi on docs/pick_test_eelkatsed.csv ja docs/pick_test_eelkatsed.md all eraldi. Atomi 30 vajutuse latentsuskatse tegemata.",
+    "safety": "Üksikasendite suunas ainult pärast TCP/R, DO/pumba, eseme, liikumisruumi ja iga trajektoori kontrolli. Ärge alustage horisontaalset liikumist Z=-130 mm juures."
+  }
+}

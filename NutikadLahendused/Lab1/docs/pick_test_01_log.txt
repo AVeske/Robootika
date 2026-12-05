@@ -1,0 +1,19 @@
+Labor 1 - proovitüki tõstmise katse nr 1 - 05.12.2026
+Allikas: kasutaja edastatud MG400 juhtimislehe sündmuste logi.
+Kasutaja suuline tulemus: robot haaras eseme, liikus lähtekohast valitud sihtkohta ning pani eseme lahtrisse 4-5. Katse oli edukas.
+Allikas: Matrix lahter 5-4. Sihtkoht: Matrix lahter 4-5.
+Asendite XYZ/R on salvestatud failis data/positions.json.
+Tähelepanu: ajad kajastavad nupu/juhtimislehe sündmuste logi, mitte roboti iga liikumise kinnitatud lõpphetki; katse kiirus ei ole logis nähtav. Üks katse ei täida 10 järjestikuse katse nõuet.
+
+ALGNE LOGI (muutmata):
+[12:13:09] enable ✓
+[12:13:09] Sliders synced to current TCP pose
+[12:13:15] Recall “above_source” → moving
+[12:13:18] Recall “source” → moving
+[12:13:21] vacuum (pull) ✓
+[12:13:23] Recall “above_source” → moving
+[12:13:25] Recall “above_finished” → moving
+[12:13:29] Recall “finished” → moving
+[12:13:32] blow (push) ✓
+[12:13:33] pump off ✓
+[12:13:35] Recall “above_finished” → moving

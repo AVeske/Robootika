@@ -1,0 +1,33 @@
+[12:17:03] enable ✓
+[12:17:03] Sliders synced to current TCP pose
+[12:17:33] Recall “above_finished” → moving
+[12:17:44] Recall “finished” → moving
+[12:17:47] vacuum (pull) ✓
+[12:17:49] Recall “above_finished” → moving
+[12:17:51] Recall “finished” → moving
+[12:17:53] Recall “above_finished” → moving
+[12:17:55] Recall “finished” → moving
+[12:17:58] Recall “above_finished” → moving
+[12:18:00] Recall “finished” → moving
+[12:18:02] Recall “above_finished” → moving
+[12:18:04] Recall “finished” → moving
+[12:18:06] Recall “above_finished” → moving
+[12:18:08] Recall “finished” → moving
+[12:18:10] Recall “above_finished” → moving
+[12:18:13] Recall “finished” → moving
+[12:18:16] Recall “above_finished” → moving
+[12:18:18] Recall “finished” → moving
+[12:18:20] Recall “above_finished” → moving
+[12:18:22] Recall “finished” → moving
+[12:18:24] Recall “above_finished” → moving
+[12:18:26] Recall “finished” → moving
+[12:18:28] Recall “above_finished” → moving
+[12:18:30] Recall “finished” → moving
+[12:18:32] Recall “above_finished” → moving
+[12:18:33] Recall “finished” → moving
+[12:18:35] Recall “above_finished” → moving
+[12:18:37] Recall “finished” → moving
+[12:18:39] Recall “above_finished” → moving
+[12:18:41] Recall “finished” → moving
+[12:18:44] pump off ✓
+[12:18:46] Recall “above_finished” → moving
